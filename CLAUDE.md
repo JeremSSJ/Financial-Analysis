@@ -20,7 +20,7 @@ subject:
 - the company name, ticker and former names
 - its sector, competitors, suppliers, customers and main products
 - earlier analyses in `companies/` and `sector/`
-- other notes, clippings and spreadsheets that mention any of the above
+- other notes, clippings, PDFs and spreadsheets that mention any of the above
 
 Search both file names and file contents.
 
@@ -38,7 +38,7 @@ Search both file names and file contents.
   don't.
 - If the search finds nothing relevant, say so in one line and carry on.
 
-Every analysis note ends with a short **"Leads from the vault"** section. It
+Every analysis note ends with a short **"Pistes trouvées dans le vault"** section. It
 lists the notes that shaped the research, each as a link with one line on what
 it prompted you to look into. Leave it out if nothing was found.
 
@@ -131,16 +131,47 @@ reader move between related work:
 - **Market notes:** screens, catalyst calendars and morning notes link to the
   company and sector notes for the names they mention, where those exist.
 - **Other vault notes** used as leads (section 1) are linked in
-  "Leads from the vault".
+  "Pistes trouvées dans le vault".
 
 Use the full path inside the vault and a readable alias, so links stay
-unambiguous: `[[companies/ASML/initiating-coverage task1 2026-11-21|ASML initiation]]`.
+unambiguous: `[[companies/ASML/initiating-coverage task1 2026-11-21|ASML, étude initiale]]`.
 Only link where it adds something, not on every mention. Don't create empty
 notes just to give a link a target.
 
 ---
 
-## 5. General
+## 5. Language: write the reports in clear French
+
+Write every `.md` report in French that is easy to understand, including for
+a reader who isn't a finance professional.
+
+- **Style:** short, direct sentences and short paragraphs. Explain the
+  reasoning behind each conclusion, not just the conclusion.
+- **Everything in the note is in French:** headings, text, tables, summaries,
+  chart titles and captions, and link aliases.
+- **Financial terms:**
+  - Use the common French term where one exists: chiffre d'affaires, marge
+    brute, dette nette, flux de trésorerie disponible.
+  - Keep the usual term where practitioners use it as is (EBITDA, DCF, P/E,
+    WACC…), and explain it in a few French words the first time it appears in
+    a note. For example: "l'EBITDA (le résultat de l'activité avant
+    amortissements, une mesure de sa rentabilité)".
+  - Avoid jargon and anglicisms when a simple French word does the job.
+- **Numbers in French format:** `1 234,5`, `12,3 %`, with the currency and
+  unit stated: `350 M€`, `4,2 Md$`.
+- **Quotes from sources** (filings, earnings calls) may stay in their original
+  language, followed by a French translation.
+- **What stays as is:**
+  - file names (skill name + date) and the folder names `companies`, `sector`
+    and `market`
+  - YAML property names and tags
+  - company and product names
+- This applies to the Markdown notes. Excel models may keep English labels
+  unless I ask otherwise.
+
+---
+
+## 6. General
 
 - Get current figures from current sources: filings, company investor
   relations pages, web search. Cite sources with links and say how recent the
